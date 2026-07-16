@@ -42,17 +42,6 @@ One possible path, offered only as a starting point — feel free to ignore it e
 
 You're free to take a completely different approach — e.g. having Gemini reason about the outline's path directly, or chaining multiple prompts.
 
-## Evaluation Criteria
-
-We're mainly looking at:
-
-- **Creativity** — how thoughtfully you handle the ambiguity of turning a 2D sketch into a 3D interpretation.
-- **Understanding of geometry** — how well you reason about and construct the resulting 3D form (extrusion, revolution, mesh construction, proportions).
-- **Visual quality** — does the final result look good? Lighting, materials, camera controls, overall polish.
-- **Functionality** — does it actually work, end to end, for more than one sketch? Reasonable handling of loading states and failures.
-
-Code quality and clean TypeScript are expected, but this challenge is judged first on the creativity and quality of the result.
-
 ## Getting Started
 
 1. You'll be provided with a Gemini API key — no need to create your own.
